@@ -8,12 +8,12 @@ We encourage you to **participate, create, and improve** by working on **real-wo
 
 ## **Table of Contents**
 
-- [Project List](PROJECT-LIST.md) - Explore all the projects.
-- [Pull Request Guidelines](PULL_REQUEST_TEMPLATE.md) - Information on how to submit your PR.
-- [Code of Conduct](CODE_OF_CONDUCT.md) - Community guidelines for respectful interaction.
-- [Contribution Guidelines](CONTRIBUTING.md) - Learn how to contribute to this repository.
-- [License](LICENSE.md) - Information on the license for this repository.
-- [Security](SECURITY.md) - Report vulnerabilities and learn how to contribute securely.
+- [Project List](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/PROJECT-LIST.md) - Explore all the projects.
+- [Pull Request Guidelines](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/PULL_REQUEST_TEMPLATE.md) - Information on how to submit your PR.
+- [Code of Conduct](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/CODE_OF_CONDUCT.md) - Community guidelines for respectful interaction.
+- [Contribution Guidelines](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/CONTRIBUTING.md) - Learn how to contribute to this repository.
+- [License](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/LICENSE.md) - Information on the license for this repository.
+- [Security](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/SECURITY.md) - Report vulnerabilities and learn how to contribute securely.
 
 ---
    
@@ -103,7 +103,7 @@ Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) while interacting with t
 
 ## **License**
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/Enthusiastic-Developer/Hackathon_Chronicles/blob/EDMain/LICENSE.md) file for details.
 
 ---
 
